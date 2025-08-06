@@ -1,0 +1,26 @@
+{
+    "name": "samodal",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "home.js",
+    "scripts": {
+        "dev": "npx webpack",
+        "prod": "npx webpack",
+        "build": "npx tsc",
+        "minify": "npx terser dist/src/SaModal.js -o dist/src/SaModal.min.js --compress --mangle && npx terser dist/src/SaModalBackground.js -o dist/src/SaModalBackground.min.js --compress --mangle"
+    },
+    "devDependencies": {
+        "terser": "^5.43.1",
+        "ts-loader": "^9.5.2",
+        "typescript": "^5.9.2",
+        "webpack": "^5.101.0",
+        "webpack-cli": "^6.0.1"
+    },
+    "dependencies": {
+        "babel-loader": "^10.0.0",
+        "dotenv": "^17.2.1"
+    }
+}
